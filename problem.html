@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html <head>
+<meta charset="UTF-8">
+
+<head>
+    <title>Решение алгоритмической задачи</title>
+    <style>
+        .nav-active {
+            background-color: #FF7518;
+            font-weight: bold;
+            color: #000000;
+            padding: 25px;
+            border-radius: 20px;
+        }
+
+        ul li a {
+            text-decoration: none;
+            color: #292626;
+            padding: 5px;
+            display: block;
+        }
+
+        ul li a:hover {
+            background-color: #9c7474;
+        }
+    </style>
+</head>
+
+<body>
+        <ul class="nav-active">
+        <li><a href="https://ageiron.ru/armii-i-soldatyi/armii-i-soldatyi-armii-i-soldatyi/vostochnaya-evropa/hronologiya-vosstaniya-bogdana-hmelniczkogo-1648-1654-g-g" target="_blank">Хронология событий</a></li>
+        <li><a href="form.html" target="_blank">Ваш предок участвовал в востании?</a></li>
+        <li><a href="team.html" target="_blank">Реестр Войска Запорожского 1649 г.</a></li>
+        <li><a href="index.html#figures" target="_self">Ключевые фигуры</a></li>
+        <li><a href="index.html#others" target="_self">Другие государства, задействованные в конфликте</a></li>
+        <li><a href="index.html#Real" target="_self">Главная</a></li>
+    </ul>
+    <p name="formulation">Дано число X. Определить, принадлежит ли заданное число заданному промежутку [a, b]. Если принадлежит - отправить все на сервер</p>
+    <form action="https://www.google.com/" id="UserEnter" name="UserEnter" target="_blank">
+        <ul>
+            <li>a: <input id="a" name="a"  type="number" value="10"></li>
+            <li>b: <input id="b"  name="b" type="number" value="20"></li>
+            <li>c: <input id="c"  name="c" type="number" value="19"></li>
+            <li>Результат решения задачи: <input id="result" name="result" value="не определен"></li>
+            <li>действие 1: <input id="verify" type="button" value="Проверить"></li>
+            <li>действие 2: <input id="send" type="button" value="Отправить"></li>
+        </ul>
+    </form>
+</body>
+<script src="./problem.js"></script>
+
+</html>
